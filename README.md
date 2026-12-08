@@ -36,4 +36,12 @@ Contrôles:
 <img width="491" height="475" alt="thumbclipboard_image_b137e054a9dc5cd8a7ed3074baa8c263_7fc234dc364d9185" src="https://github.com/user-attachments/assets/d9b04f2e-ac98-456c-995f-d695541067ee" />
 <img width="414" height="361" alt="image" src="https://github.com/user-attachments/assets/56301d4d-d47d-4f68-93cd-ff12e9ebe114" />
 
+## Comment compiler et lancer (Windows) :
+
+Ce projet utilise la bibliothèque multimédia de Windows (`winmm`), il est donc conçu pour Windows. Compilez le fichier source avec `g++` (MinGW) :
+
+```bash
+g++ 3dcube.cpp -o 3dcube.exe -lwinmm
+3dcube.exe
+```
 
