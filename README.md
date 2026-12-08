@@ -23,7 +23,7 @@ Fonctionnement :
 
 Contrôles:
 - WASD + Space + Shift - déplacement
-- Touches fléchées du clavier / L (en cours de développement) - camera
+- Touches fléchées du clavier / L (en cours de développement) - caméra
 - 1 / 2 / 3 - changer le mode de la rotation de l'objet
 - Numpad 1 - changer le mode d'édition de la scène
 - R - changer le mode d'édition d'un objet
