@@ -1,4 +1,4 @@
-# moteur 3d
+# moteur 3d (Mini-Blender)
 moteur 3d (mini-blender) créé uniquement par moi dans la console. Mon projet le plus développé
 <img width="800" height="542" alt="video7" src="https://github.com/user-attachments/assets/bb2c5ffb-e575-4ed4-b82b-2056e28b7b9e" />
 <img width="800" height="542" alt="video8" src="https://github.com/user-attachments/assets/40e9a94f-1255-4c31-9195-61f3d8231324" />
